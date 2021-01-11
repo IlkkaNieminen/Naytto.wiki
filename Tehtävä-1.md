@@ -1,6 +1,6 @@
 # Uusien käyttäjäryhmien luonti:
 
-Luotu uudet organisaatioyksiköt HR, Myynti ja Tukipalvelut, joihin lisätty annetut käyttäjät.
+Luotu uudet organisaatioyksiköt HR, Myynti ja Tukipalvelut, joihin lisätty listassa https://github.com/IlkkaNieminen/Naytto/blob/main/K%C3%A4ytt%C3%A4j%C3%A4t.xlsx annetut käyttäjät.
 
 
 ![](https://github.com/IlkkaNieminen/Naytto/blob/main/vmware_5XLGz1NQsj.png)
