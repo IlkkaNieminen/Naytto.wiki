@@ -2,4 +2,17 @@
 
 Luotu uudet organisaatioyksiköt HR, Myynti ja Tukipalvelut, joihin lisätty annetut käyttäjät.
 
+
 ![](https://github.com/IlkkaNieminen/Naytto/blob/main/vmware_5XLGz1NQsj.png)
+
+
+
+Luotu uusi Tietokantaprojekti-ryhmä, johon lisätty Tukipalvelut-ryhmän jäsenet.
+
+![](https://github.com/IlkkaNieminen/Naytto/blob/main/vmware_uQiIoaXIQ6.png)
+
+
+
+Tämän lisäksi luotu jaettu kansio "Tietokantaprojekti", johon määritelty oikeudet luku-, kirjoitus- ja muokkausoikeudet (Ei poisto-oikeutta) Tietokantaprojekti-ryhmän jäsenille.
+
+![](https://github.com/IlkkaNieminen/Naytto/blob/main/vmware_mAw7UMIufy.png)
