@@ -1,0 +1,1 @@
+# DMZ-verkon konfigurointi.
