@@ -1,0 +1,1 @@
+# MSSQL-tietokannan varmistus.
