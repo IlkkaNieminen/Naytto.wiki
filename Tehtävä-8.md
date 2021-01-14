@@ -10,6 +10,6 @@ Nämä asiat on helppo tarkastaa sovelluksen avulla, ja laittaa kuntoon, jos on 
 
 ### Mahdollisia parannuksia turvatoimiin.
 
-Yksi asia jota en ole itse tehnyt, mutta suunnitellut, olisi toisen langattoman verkon luonti olemassa olevan rinnalle. Toiseen verkkoon voisi sijoittaa kaikki kodin IOT-laitteet, tai kaikki sellaiset, jotka ottavat yhteyden johonkin ulkoiseen tuntemattomaan instanssiin. Esimerkkinä robotti-imuri, jonka yhteys toimii kiinalaisen serverin kautta. Näin saisin eriytettyä tällaiset laitteet päätoimisesta verkosta. Tämän lisäksi voisi vielä tehdä yhden vierasverkon mahdollisia tilapäisiä laiteyhteyksiä varten. Näin tehtynä voi myös piilottaa pääverkon kokonaan, jolloin ulkopuoliset eivät edes näe sitä.
+Yksi asia jota en ole itse tehnyt, mutta suunnitellut, olisi toisen langattoman verkon luonti olemassa olevan rinnalle. Toiseen verkkoon voisi sijoittaa kaikki kodin IOT-laitteet, ja muut ylimääräiset laitteet, kuten televisiot. Etenkin jos ne pyrkivät ottamaan yhteyden johonkin ulkoiseen tuntemattomaan instanssiin. Esimerkkinä robotti-imuri, jonka yhteys toimii kiinalaisen serverin kautta. Näin saisin eriytettyä tällaiset laitteet päätoimisesta verkosta. Tämän lisäksi voisi vielä tehdä yhden vierasverkon mahdollisia tilapäisiä laiteyhteyksiä varten. Näin tehtynä voi myös piilottaa pääverkon kokonaan, jolloin ulkopuoliset eivät edes näe sitä.
 
 Tätä alankin seuraavaksi puuhaamaan, jotta saan kaikenmaailman pahilaiset pidettyä pois verkostani... 
