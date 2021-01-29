@@ -1,6 +1,21 @@
 # Nginx-palvelimen asennus.
 
-Nginx:a varten asennettu Centos8 käyttöjärjestelmä. Käyttöjärjestelmään lisätty Open VM Tools komennolla ```sudo yum install open-vm-tools```.
+Nginx:a varten asennettu Centos8 käyttöjärjestelmä.
+
+### Käyttöjärjestelmän Käyttäjätunnukset:
+
+| Käyttäjätunnus | Salasana | 
+| --- | --- |
+| root | Q2werty |
+| User | Q2werty |
+
+### Käyttöjärjestelmän IP-osoite muutettu:
+
+![](https://github.com/IlkkaNieminen/Naytto/blob/main/Nginx-verkkoasetukset.png)
+
+
+
+Käyttöjärjestelmään lisätty Open VM Tools komennolla ```sudo yum install open-vm-tools```.
 
 Lisäksi asennettu FTP-palvelin komennolla ```sudo dnf install vsftpd```.
 
@@ -10,7 +25,13 @@ Itse Nginx asentuu komennolla ```sudo yum install nginx```, jonka lisäksi palve
 
 ```sudo systemctl start nginx```
 
-Näiden lisäksi asennettu FirewallD komennolla ```sudo yum install firewall-config```, ja tämän avulla avattu portti 80 Nginx-palvelimelle.
+Näiden lisäksi avattu portit 80 ja 443 komennoilla.
+
+```firewall-cmd --zone=public --permanent --add-service=http```
+
+```firewall-cmd --zone=public --permanent --add-service=https```
+
+```firewall-cmd --reload```
 
 Palvelin testataan selaimella osoitteella ```localhost```
 
