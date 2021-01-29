@@ -1,6 +1,7 @@
 # Uusien käyttäjäryhmien luonti:
 
 Luotu uudet organisaatioyksiköt HR, Myynti ja Tukipalvelut, joihin lisätty listassa https://github.com/IlkkaNieminen/Naytto/blob/main/K%C3%A4ytt%C3%A4j%C3%A4t.xlsx annetut käyttäjät.
+Käyttäjien lisäämisen ei käytetty Powershell-skriptiä, koska käyttäjiä on niin vähän. Työ on vaivattomampi käyttäjät käsin lisäämällä.
 
 
 ![](https://github.com/IlkkaNieminen/Naytto/blob/main/vmware_5XLGz1NQsj.png)
