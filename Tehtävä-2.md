@@ -15,15 +15,27 @@ Nginx:a varten asennettu Centos8 käyttöjärjestelmä.
 
 
 
-Käyttöjärjestelmään lisätty Open VM Tools komennolla ```sudo yum install open-vm-tools```.
+Käyttöjärjestelmään lisätty Open VM Tools komennolla:
 
-Lisäksi asennettu FTP-palvelin komennolla ```sudo dnf install vsftpd```.
+```sudo yum install open-vm-tools```.
 
-Itse Nginx asentuu komennolla ```sudo yum install nginx```, jonka lisäksi palvelimen voi kytkeä käyttöön komennoilla:
+Lisäksi asennettu FTP-palvelin komennolla:
+
+ ```sudo dnf install vsftpd```.
+
+Itse Nginx asentuu komennolla:
+
+ ```sudo yum install nginx```
+
+Lisäksi palvelimen voi kytkeä käyttöön komennoilla:
 
 ```sudo systemctl enable nginx```
 
 ```sudo systemctl start nginx```
+
+Tarvittaessa palvelun tilan voi tarkastaa komennolla:
+
+ ```sudo systemctl status nginx```
 
 Näiden lisäksi avattu portit 80 ja 443 komennoilla.
 
