@@ -27,11 +27,11 @@ Itse Nginx asentuu komennolla ```sudo yum install nginx```, jonka lisäksi palve
 
 Näiden lisäksi avattu portit 80 ja 443 komennoilla.
 
-```firewall-cmd --zone=public --permanent --add-service=http```
+```sudo firewall-cmd --zone=public --permanent --add-service=http```
 
-```firewall-cmd --zone=public --permanent --add-service=https```
+```sudo firewall-cmd --zone=public --permanent --add-service=https```
 
-```firewall-cmd --reload```
+```sudo firewall-cmd --reload```
 
 Palvelin testataan selaimella osoitteella ```localhost```
 
