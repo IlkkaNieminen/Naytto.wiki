@@ -33,7 +33,7 @@ Näiden lisäksi avattu portit 80 ja 443 komennoilla.
 
 ```sudo firewall-cmd --reload```
 
-Palvelin testataan selaimella osoitteella ```localhost```
+Palvelin testataan selaimella osoitteella ```http://localhost```
 
 ![](https://github.com/IlkkaNieminen/Naytto/blob/main/vmware_S51W4At5zT.png) 
 
