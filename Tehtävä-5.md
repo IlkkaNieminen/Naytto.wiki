@@ -1,1 +1,1 @@
-#
+# DMZ-verkon avoimet portit.
