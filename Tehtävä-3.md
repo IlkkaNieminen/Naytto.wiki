@@ -18,8 +18,9 @@ Tämän lisäksi Full Backup viikonloppuisin esimerkiksi lauantain ja sunnuntain
 
 ### Muista myös testata varmistusten toimivuus!
 
-Lisäksi olisi hyvä suorittaa uudelleen indeksointi esim. joka toinen kuukausi, sekä indeksien uudelleenorganisointi esim. joka toinen vkl.
+Lisäksi olisi hyvä suorittaa uudelleen indeksointi esim. joka toinen kuukausi, sekä indeksien uudelleenorganisointi esim. joka toinen viikonloppu.
 Muutoinkin varmistusten ottaminen riippuu datan luonteesta, ja käyttötarpeesta. Differentiaalivarmistus voitaisiin ottaa harvemmin ja pitää huoli siitä, että häntä- ja transaktioloki pidetään ajantasalla päivittäin. Myös se, käytetäänkö tietokantaa öisin tai viikonloppuisin, vaikuttaa varmistusajankohtien suunnitteluun.
 
+Lisäksi nauhojen vaihto nykyaikaisempiin tallennusratkaisuihin olisi suotavaa, jos uudistus vain voidaan saada mahtumaan budjettiin...
 
 
