@@ -61,3 +61,5 @@
                 -Murtautuminen kiinteistöön
                
                 -Kulunvalvonnan virhe tilanteet
+
+Tällaisiin riskeihin tulisi varautua järjestelmää rakennettaessa, sekä välttämättömille järjestelmille pyrkiä luomaan vahingon sattuessa käytettävä varajärjestelmä.
