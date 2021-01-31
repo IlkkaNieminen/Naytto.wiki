@@ -8,7 +8,7 @@ Voidaan käyttää vaihtoehtona Maintenance Plan Wizardia, tai vain luoda uusi s
 ![](https://github.com/IlkkaNieminen/Naytto/blob/main/vmware_PLDVRf4ytY.png)
 
 Koska päivittäisiä tietoja syntyy paljon, tekisin inkrementaalivarmistuksen joka yö. 
-Tehtävien ajastuksen voi ottaa Schedule-kohdasta.
+Tehtävien ajastuksen voi ottaa käyttöön Schedule-kohdasta.
 
 ![](https://github.com/IlkkaNieminen/Naytto/blob/main/vmware_ELRiK8yVTO.png)
 
