@@ -1,1 +1,3 @@
-# DMZ-verkon konfigurointi.
+# OpnSense-konfigurointi Nginx-palvelimen yhteyksien luomiseksi ulko- ja sisäverkkoon.
+
+Annettua tehtävää olen tätä kirjoittaessa koittanut ratkoa useita kymmeniä tunteja. Olen etsinyt vastausta pulmaan netistä lukemattomilla eri hakusanoilla, koittanut eri variaatioita opnsense:lla ja jopa asentanut opnsense-palomuurin kokonaan alusta asti uudelleen. Kokeilussa ollut eri variaatioita Port Forward-asetuksia, Rules sääntöjä ja Aliaksiakin tullut koitettua. Jopa Nginx Plugin ollut kokeilussa. Palvelin näkyy kaikille sisäverkon koneille, mutta ei ulkoverkkoon. Opnsense ja palomuurisääntöjen luominen kaipaisivat selvästi lisää harjoitusta ja opetusta aiheesta. Kokemus on tosin ollut monin tavoin opettava.
