@@ -26,7 +26,9 @@ Käyttöjärjestelmän VMWare-asetukset seuraavat:
 
 ![](https://github.com/IlkkaNieminen/Naytto/blob/main/Nginx-verkkoasetukset.png)
 
+IP-osoitteen muutoksen jälkeen tehty palomuurisääntö OpnSenseen, jolla sallitaan palvelimeen sisään tuleva liikenne. Tällä saadaan toimiva internet yhteys asennusta varten.
 
+### Nginx-asennus ja tarvittavat muut asennukset/määritykset:
 
 Käyttöjärjestelmään lisätty Open VM Tools komennolla:
 
