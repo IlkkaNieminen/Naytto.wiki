@@ -1,6 +1,19 @@
 # Nginx-palvelimen asennus.
 
-Nginx:a varten asennettu Centos8 käyttöjärjestelmä.
+Nginx:a varten asennettu Centos8-64bit käyttöjärjestelmä. 
+
+Käyttöjärjestelmän VMWare-asetukset seuraavat:
+
+| Laite | Asetus |
+| --- | --- |
+| RAM | 4 GB |
+| Prosessorit | 2 ydintä |
+| Kovalevy | 20 GB |
+| Verkkokortti | Custom (DMZ) | 
+| Asennusmedia | CentOS-8.2.2004-x86_64-dvd1 |
+
+
+
 
 ### Käyttöjärjestelmän Käyttäjätunnukset:
 
