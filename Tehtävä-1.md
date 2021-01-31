@@ -13,7 +13,7 @@ Luotu uusi Tietokantaprojekti-ryhmä, johon lisätty Tukipalvelut-ryhmän jäsen
 
 
 
-Tämän lisäksi luotu jaettu kansio "Tietokantaprojekti"AD-koneen C-levylle. Hakemistoon määritelty oikeudet luku-, kirjoitus- ja muokkausoikeudet (Ei poisto-oikeutta) Tietokantaprojekti-ryhmän jäsenille.
+Tämän lisäksi luotu jaettu kansio "Tietokantaprojekti"AD-koneen C-levylle. Hakemistoon määritelty luku-, kirjoitus- ja muokkausoikeudet (Ei poisto-oikeutta) Tietokantaprojekti-ryhmän jäsenille.
 
 ![](https://github.com/IlkkaNieminen/Naytto/blob/main/vmware_mAw7UMIufy.png)
 
