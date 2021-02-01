@@ -40,4 +40,4 @@ Urheiluseuran pitäisi laatia julkinen henkilörekisteriseloste pelaajarekisteri
 
 Jos verkkomme olisi toteutettu virtualisoinnin sijaan fyysisillä laitteilla, mitkä riskit voisivat johtaa käytettävyyden menetykseen. Mainitse vähintään 10 riskiä ja arvioi, kuinka todennäköisiä ne olisivat aikaperspektiivillä 0 - 5 vuotta. Laadi taulukko vastauksista.
 
- Add a custom footer
+
